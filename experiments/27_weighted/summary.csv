@@ -1,0 +1,15 @@
+set,loss_pct,base_random,weighted_random,base_greeting,weighted_greeting,gained_25,lost_25,wrong_base,wrong_weighted
+trials,0,20,20,5,5,0,0,0,0
+trials,25,14,16,1,4,5,0,0,0
+trials,50,9,13,1,3,7,1,0,0
+trials,60,2,9,1,1,7,0,0,0
+trials,75,0,0,0,0,0,0,0,0
+trials,80,0,0,0,0,0,0,0,0
+trials,100,0,0,0,0,0,0,0,0
+fresh,0,20,20,5,5,0,0,0,0
+fresh,25,16,16,2,3,1,0,0,0
+fresh,50,8,12,0,3,7,0,0,0
+fresh,60,5,9,0,1,5,0,0,0
+fresh,75,0,0,0,0,0,0,0,0
+fresh,80,0,0,0,0,0,0,0,0
+fresh,100,0,0,0,0,0,0,0,0
