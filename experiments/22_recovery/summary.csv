@@ -1,0 +1,17 @@
+first_seed,method,loss_pct,filter_hz,exact_20,wrong_20,blank_20,greeting_or_noise
+53000,old,0,0,20,0,0,exact
+53000,double,0,0,20,0,0,exact
+53000,old,75,0,0,0,20,blank
+53000,double,75,0,15,0,5,exact
+53000,old,75,40,0,0,20,blank
+53000,double,75,40,0,0,20,blank
+53000,old,100,0,0,0,20,blank
+53000,double,100,0,0,0,20,blank
+54000,old,0,0,20,0,0,exact
+54000,edge,0,0,20,0,0,exact
+54000,old,75,0,0,0,20,blank
+54000,edge,75,0,20,0,0,exact
+54000,old,75,40,0,0,20,blank
+54000,edge,75,40,0,0,20,blank
+54000,old,100,0,0,0,20,blank
+54000,edge,100,0,0,0,20,blank
