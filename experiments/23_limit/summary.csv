@@ -1,0 +1,6 @@
+loss_pct,gap_s,exact_20,blank_20,wrong_20,greeting_or_noise,acquired_21
+75,34.74,20,0,0,exact,21
+80,37.056,16,4,0,exact,21
+85,39.372,1,19,0,blank,21
+90,41.688,0,20,0,blank,21
+100,46.32,0,20,0,blank,0
