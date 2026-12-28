@@ -1,0 +1,45 @@
+{
+  "source": "NASA JPL Horizons",
+  "target": "Moon (301)",
+  "station": {
+    "lon": 6.396,
+    "lat": 52.812,
+    "elevation": 0.015,
+    "body": 399
+  },
+  "frequency_hz": 1299650000.0,
+  "model": "Approximate monostatic spherical Moon",
+  "limitations": [
+    "Approximate station coordinates",
+    "Representative receive-window timestamps",
+    "Uncalibrated instrumental latency",
+    "No full retarded-time propagation solution",
+    "Lunar surface scattering and rotation not modelled"
+  ],
+  "results": [
+    {
+      "utc_approx": "2026-10-24T18:11:27",
+      "moon_centre_distance_km": 372093.42579350306,
+      "radial_velocity_km_s": -0.2915593,
+      "predicted_centre_delay_s": 2.482340138079812,
+      "predicted_near_surface_delay_s": 2.470749452899866,
+      "measured_delay_s": 2.47152,
+      "delay_residual_ms": 0.7705471001338005,
+      "predicted_doppler_hz": 2527.9157906300634,
+      "measured_doppler_hz": 2528,
+      "doppler_residual_hz": 0.08420936993661599
+    },
+    {
+      "utc_approx": "2026-10-24T18:12:27",
+      "moon_centre_distance_km": 372075.9500470039,
+      "radial_velocity_km_s": -0.2909456,
+      "predicted_centre_delay_s": 2.482223552448434,
+      "predicted_near_surface_delay_s": 2.4706328672684883,
+      "measured_delay_s": 2.47192,
+      "delay_residual_ms": 1.2871327315115977,
+      "predicted_doppler_hz": 2522.594808172259,
+      "measured_doppler_hz": 2522,
+      "doppler_residual_hz": -0.5948081722590359
+    }
+  ]
+}
