@@ -1,0 +1,12 @@
+loss_pct,filter_hz,method,exact_of_20,wrong_of_20,blank_of_20,greeting_or_noise
+0,0,old,20,0,0,exact
+0,0,new,20,0,0,exact
+50,0,old,19,0,1,exact
+50,0,new,20,0,0,exact
+60,0,old,0,0,20,blank
+60,0,order_only,3,0,17,blank
+60,0,new,20,0,0,exact
+60,40,old,0,0,20,blank
+60,40,new,15,0,5,exact
+100,0,old,0,0,20,blank
+100,0,new,0,0,20,blank
