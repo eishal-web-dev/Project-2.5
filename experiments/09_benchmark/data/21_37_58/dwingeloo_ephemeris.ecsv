@@ -1,0 +1,95 @@
+# %ECSV 1.0
+# ---
+# datatype:
+# - {name: targetname, unit: '---', datatype: string}
+# - {name: datetime_str, unit: '---', datatype: string}
+# - {name: datetime_jd, unit: d, datatype: float64}
+# - {name: solar_presence, unit: '---', datatype: string}
+# - {name: lunar_presence, unit: '---', datatype: string}
+# - {name: RA, unit: deg, datatype: float64}
+# - {name: DEC, unit: deg, datatype: float64}
+# - {name: RA_app, unit: deg, datatype: float64}
+# - {name: DEC_app, unit: deg, datatype: float64}
+# - {name: RA_rate, unit: arcsec / h, datatype: float64}
+# - {name: DEC_rate, unit: arcsec / h, datatype: float64}
+# - {name: AZ, unit: deg, datatype: float64}
+# - {name: EL, unit: deg, datatype: float64}
+# - {name: AZ_rate, unit: arcsec / min, datatype: float64}
+# - {name: EL_rate, unit: arcsec / min, datatype: float64}
+# - {name: sat_X, unit: arcsec, datatype: int64}
+# - {name: sat_Y, unit: arcsec, datatype: int64}
+# - {name: sat_PANG, unit: deg, datatype: int64}
+# - {name: siderealtime, unit: h, datatype: float64}
+# - {name: airmass, unit: '---', datatype: float64}
+# - {name: magextinct, unit: mag, datatype: float64}
+# - {name: V, unit: mag, datatype: float64}
+# - {name: surfbright, unit: mag / arcsec2, datatype: float64}
+# - {name: illumination, unit: '%', datatype: float64}
+# - {name: illum_defect, unit: arcsec, datatype: float64}
+# - {name: sat_sep, unit: arcsec, datatype: float64}
+# - {name: sat_vis, unit: '---', datatype: string}
+# - {name: ang_width, unit: arcsec, datatype: float64}
+# - {name: PDObsLon, unit: deg, datatype: float64}
+# - {name: PDObsLat, unit: deg, datatype: float64}
+# - {name: PDSunLon, unit: deg, datatype: float64}
+# - {name: PDSunLat, unit: deg, datatype: float64}
+# - {name: SubSol_ang, unit: deg, datatype: float64}
+# - {name: SubSol_dist, unit: arcsec, datatype: float64}
+# - {name: NPole_ang, unit: deg, datatype: float64}
+# - {name: NPole_dist, unit: arcsec, datatype: float64}
+# - {name: EclLon, unit: deg, datatype: float64}
+# - {name: EclLat, unit: deg, datatype: float64}
+# - {name: r, unit: AU, datatype: float64}
+# - {name: r_rate, unit: km / s, datatype: float64}
+# - {name: delta, unit: AU, datatype: float64}
+# - {name: delta_rate, unit: km / s, datatype: float64}
+# - {name: lighttime, unit: min, datatype: float64}
+# - {name: vel_sun, unit: km / s, datatype: float64}
+# - {name: vel_obs, unit: km / s, datatype: float64}
+# - {name: elong, unit: deg, datatype: float64}
+# - {name: elongFlag, unit: '---', datatype: string}
+# - {name: alpha, unit: deg, datatype: float64}
+# - {name: lunar_elong, unit: deg, datatype: float64}
+# - {name: lunar_illum, unit: '%', datatype: float64}
+# - {name: sat_alpha, unit: deg, datatype: int64}
+# - {name: sunTargetPA, unit: deg, datatype: float64}
+# - {name: velocityPA, unit: deg, datatype: float64}
+# - {name: OrbPlaneAng, unit: deg, datatype: float64}
+# - {name: constellation, unit: '---', datatype: string}
+# - {name: TDB-UT, unit: s, datatype: float64}
+# - {name: ObsEclLon, unit: deg, datatype: float64}
+# - {name: ObsEclLat, unit: deg, datatype: float64}
+# - {name: NPole_RA, unit: deg, datatype: float64}
+# - {name: NPole_DEC, unit: deg, datatype: float64}
+# - {name: GlxLon, unit: deg, datatype: float64}
+# - {name: GlxLat, unit: deg, datatype: float64}
+# - {name: solartime, unit: h, datatype: float64}
+# - {name: earth_lighttime, unit: min, datatype: float64}
+# - {name: RA_3sigma, unit: arcsec, datatype: int64}
+# - {name: DEC_3sigma, unit: arcsec, datatype: int64}
+# - {name: SMAA_3sigma, unit: arcsec, datatype: int64}
+# - {name: SMIA_3sigma, unit: arcsec, datatype: int64}
+# - {name: Theta_3sigma, unit: deg, datatype: int64}
+# - {name: Area_3sigma, unit: arcsec2, datatype: int64}
+# - {name: RSS_3sigma, unit: arcsec, datatype: int64}
+# - {name: r_3sigma, unit: km, datatype: int64}
+# - {name: r_rate_3sigma, unit: km / s, datatype: int64}
+# - {name: SBand_3sigma, unit: Hz, datatype: int64}
+# - {name: XBand_3sigma, unit: Hz, datatype: int64}
+# - {name: DoppDelay_3sigma, unit: s, datatype: int64}
+# - {name: true_anom, unit: deg, datatype: int64}
+# - {name: hour_angle, unit: h, datatype: float64}
+# - {name: alpha_true, unit: deg, datatype: float64}
+# - {name: PABLon, unit: deg, datatype: float64}
+# - {name: PABLat, unit: deg, datatype: float64}
+# schema: astropy-2.0
+targetname datetime_str datetime_jd solar_presence lunar_presence RA DEC RA_app DEC_app RA_rate DEC_rate AZ EL AZ_rate EL_rate sat_X sat_Y sat_PANG siderealtime airmass magextinct V surfbright illumination illum_defect sat_sep sat_vis ang_width PDObsLon PDObsLat PDSunLon PDSunLat SubSol_ang SubSol_dist NPole_ang NPole_dist EclLon EclLat r r_rate delta delta_rate lighttime vel_sun vel_obs elong elongFlag alpha lunar_elong lunar_illum sat_alpha sunTargetPA velocityPA OrbPlaneAng constellation TDB-UT ObsEclLon ObsEclLat NPole_RA NPole_DEC GlxLon GlxLat solartime earth_lighttime RA_3sigma DEC_3sigma SMAA_3sigma SMIA_3sigma Theta_3sigma Area_3sigma RSS_3sigma r_3sigma r_rate_3sigma SBand_3sigma XBand_3sigma DoppDelay_3sigma true_anom hour_angle alpha_true PABLon PABLat
+"Moon (301)" "2026-Oct-24 21:37:58.000" 2461338.401365741 "" m 11.83016 8.37469 12.18507 8.5242 1335.369 950.4721 168.736123 45.237513 862.12 119.62 "" "" "" 0.2793629392 1.406 0.393 -12.365 3.786 97.76616 43.3227 487509.7 * 1939.383 354.404421 -4.157825 11.392501 -1.386071 256.93 286.61 338.1313 -967.14 31.0808 0.007 0.996942071686 -0.2496946 0.00247040098969 -0.0976811 0.0205457 30.9545388 0.8215877 162.7719 /T 17.1859 0.0 97.7662 "" 76.894 245.991 -3.05386 Psc 69.182459 14.5264085 3.036371 272.20995 67.83435 121.187586 -54.480971 22.3234135132 0.000354 "" "" "" "" "" "" "" "" "" "" "" "" "" -0.532975355 17.1913 22.6156 1.5378
+"Moon (301)" "2026-Oct-24 21:38:28.000" 2461338.401712963 "" m 11.83328 8.3769 12.1882 8.5264 1335.228 950.2927 168.906212 45.254019 862.33 118.07 "" "" "" 0.2877190871 1.406 0.393 -12.366 3.786 97.76698 43.3072 487569.5 * 1939.399 354.403544 -4.158715 11.388283 -1.386076 256.94 286.56 338.1315 -967.146 31.0811 0.007 0.996942021606 -0.2497625 0.00247038145771 -0.0971091 0.02054554 30.9545654 0.8214052 162.775 /T 17.1827 0.0 97.767 "" 76.899 245.992 -3.05467 Psc 69.182459 14.5301174 3.037194 272.20995 67.83434 121.193006 -54.478855 22.3317473594 0.000354 "" "" "" "" "" "" "" "" "" "" "" "" "" -0.524827581 17.1881 22.6176 1.5382
+"Moon (301)" "2026-Oct-24 21:38:58.000" 2461338.402060185 "" m 11.83641 8.3791 12.19133 8.5286 1335.089 950.113 169.076391 45.27031 862.54 116.52 "" "" "" 0.2960752351 1.406 0.393 -12.366 3.786 97.76779 43.2918 487628.6 * 1939.414 354.402666 -4.159605 11.384065 -1.38608 256.94 286.51 338.1317 -967.153 31.0815 0.007 0.996941971513 -0.2498305 0.00247036204045 -0.096537 0.02054537 30.9545921 0.8212242 162.7782 /T 17.1796 0.0 97.7678 "" 76.903 245.992 -3.05549 Psc 69.182459 14.5338259 3.0380167 272.20995 67.83434 121.198424 -54.476739 22.3400812054 0.000354 "" "" "" "" "" "" "" "" "" "" "" "" "" -0.516679787 17.185 22.6197 1.5386
+"Moon (301)" "2026-Oct-24 21:39:28.000" 2461338.402407407 "" m 11.83953 8.3813 12.19445 8.5308 1334.953 949.9331 169.24666 45.286386 862.75 114.97 "" "" "" 0.3044313831 1.405 0.393 -12.366 3.786 97.7686 43.2763 487686.8 * 1939.429 354.401788 -4.160495 11.379847 -1.386084 256.95 286.46 338.1319 -967.159 31.0819 0.007 0.996941921405 -0.2498984 0.00247034273795 -0.0959647 0.02054521 30.9546187 0.8210444 162.7814 /T 17.1764 0.0 97.7686 "" 76.908 245.992 -3.0563 Psc 69.182459 14.5375339 3.0388392 272.20996 67.83434 121.203842 -54.474623 22.348415051 0.000354 "" "" "" "" "" "" "" "" "" "" "" "" "" -0.508531972 17.1818 22.6217 1.5391
+"Moon (301)" "2026-Oct-24 21:39:58.000" 2461338.402754629 "" m 11.84265 8.3835 12.19758 8.533 1334.82 949.753 169.417016 45.302246 862.95 113.41 "" "" "" 0.312787531 1.405 0.393 -12.366 3.786 97.76942 43.2609 487744.3 * 1939.444 354.40091 -4.161384 11.375629 -1.386088 256.95 286.41 338.1321 -967.166 31.0822 0.007 0.996941871285 -0.2499663 0.00247032355023 -0.0953922 0.02054505 30.9546453 0.820866 162.7845 /T 17.1733 0.0 97.7694 "" 76.913 245.992 -3.05711 Psc 69.182459 14.5412415 3.0396615 272.20996 67.83434 121.209259 -54.472507 22.3567488965 0.000354 "" "" "" "" "" "" "" "" "" "" "" "" "" -0.500384137 17.1787 22.6237 1.5395
+"Moon (301)" "2026-Oct-24 21:40:28.000" 2461338.403101852 "" m 11.84577 8.3857 12.2007 8.5352 1334.688 949.5728 169.58746 45.31789 863.15 111.86 "" "" "" 0.321143679 1.404 0.393 -12.366 3.786 97.77023 43.2455 487801.0 * 1939.459 354.400031 -4.162273 11.371411 -1.386092 256.96 286.36 338.1323 -967.172 31.0826 0.007 0.99694182115 -0.2500343 0.00247030447733 -0.0948196 0.0205449 30.9546719 0.820689 162.7877 /T 17.1701 0.0 97.7702 "" 76.918 245.992 -3.05792 Psc 69.182459 14.5449486 3.0404835 272.20996 67.83434 121.214674 -54.470391 22.3650827417 0.000354 "" "" "" "" "" "" "" "" "" "" "" "" "" -0.492236283 17.1755 22.6258 1.5399
+"Moon (301)" "2026-Oct-24 21:40:58.000" 2461338.403449074 "" m 11.84889 8.3879 12.20382 8.5374 1334.56 949.3923 169.75799 45.333318 863.35 110.3 "" "" "" 0.329499827 1.404 0.393 -12.366 3.786 97.77104 43.23 487856.9 * 1939.474 354.399151 -4.163162 11.367193 -1.386096 256.96 286.31 338.1325 -967.178 31.0829 0.007 0.996941771002 -0.2501022 0.00247028551928 -0.0942468 0.02054474 30.9546986 0.8205133 162.7909 /T 17.167 0.0 97.771 "" 76.923 245.993 -3.05874 Psc 69.182459 14.5486553 3.0413052 272.20996 67.83433 121.220088 -54.468275 22.3734165867 0.000354 "" "" "" "" "" "" "" "" "" "" "" "" "" -0.48408841 17.1724 22.6278 1.5403
+"Moon (301)" "2026-Oct-24 21:41:28.000" 2461338.403796296 "" m 11.85202 8.3901 12.20695 8.53959 1334.433 949.2117 169.928605 45.348529 863.54 108.74 "" "" "" 0.3378559749 1.404 0.393 -12.366 3.786 97.77186 43.2146 487912.0 * 1939.489 354.398272 -4.164051 11.362974 -1.3861 256.97 286.26 338.1327 -967.185 31.0833 0.007 0.99694172084 -0.2501701 0.0024702666761 -0.0936739 0.02054458 30.9547252 0.8203389 162.794 /T 17.1638 0.0 97.7719 "" 76.928 245.993 -3.05955 Psc 69.182459 14.5523615 3.0421267 272.20996 67.83433 121.225502 -54.46616 22.3817504314 0.000354 "" "" "" "" "" "" "" "" "" "" "" "" "" -0.475940518 17.1692 22.6298 1.5407
+"Moon (301)" "2026-Oct-24 21:41:58.000" 2461338.404143518 "" m 11.85514 8.3923 12.21007 8.54179 1334.31 949.0308 170.099303 45.363524 863.73 107.18 "" "" "" 0.3462121229 1.403 0.392 -12.366 3.785 97.77267 43.1992 487966.3 * 1939.504 354.397391 -4.164939 11.358756 -1.386104 256.97 286.21 338.1329 -967.191 31.0836 0.007 0.996941670665 -0.2502381 0.00247024794784 -0.0931009 0.02054443 30.9547518 0.8201659 162.7972 /T 17.1607 0.0 97.7727 "" 76.933 245.993 -3.06036 Psc 69.182459 14.5560673 3.0429479 272.20996 67.83433 121.230914 -54.464045 22.3900842759 0.000354 "" "" "" "" "" "" "" "" "" "" "" "" "" -0.467792607 17.1661 22.6319 1.5411

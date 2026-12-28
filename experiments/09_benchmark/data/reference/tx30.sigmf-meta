@@ -1,0 +1,51 @@
+{
+    "global": {
+        "core:author": "Thomas Telkamp",
+        "core:datatype": "ci16_le",
+        "core:description": "zadoff-chu-fs250000-fzc25000-l750000-q1351-30sec-8x",
+        "core:extensions": [
+            {
+                "name": "vrt",
+                "optional": true,
+                "version": "1.0.0"
+            },
+            {
+                "name": "zc",
+                "optional": true,
+                "version": "1.0.0"
+            },
+            {
+                "name": "tx",
+                "optional": true,
+                "version": "1.0.0"
+            }
+        ],
+        "core:num_channels": 1,
+        "core:offset": 0,
+        "core:sample_rate": 250000.0,
+        "core:sha512": "8b6425bf379a7fabc4189f241527bddcbe4051c965620e6d0105e254503e6ce46fbb3fb1226e28204ee4c0d4af1b890139e7d2872abc5853292d1694de7fb592",
+        "core:version": "1.2.6",
+        "tx:backoff_db": 1.0,
+        "tx:period_samples": 7500000,
+        "tx:repeats": 8,
+        "tx:target": "moon",
+        "vrt:tx_gain": 10,
+        "zc:chip_rate": 25000,
+        "zc:delay_depth": 0.011590685179945387,
+        "zc:ghost_margin": 1.8763888888888889,
+        "zc:length": 750000,
+        "zc:max_doppler": 12,
+        "zc:processing": "full_period",
+        "zc:pulse_shape": "rect",
+        "zc:root": 1351,
+        "zc:samples_per_chip": 10
+    },
+    "captures": [
+        {
+            "core:datetime": "2026-10-22T18:32:16.634493Z",
+            "core:frequency": 1299650000,
+            "core:sample_start": 0
+        }
+    ],
+    "annotations": []
+}

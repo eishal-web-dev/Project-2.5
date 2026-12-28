@@ -1,0 +1,57 @@
+[
+  {
+    "dataset": "18_15_53",
+    "period_s": 60.0,
+    "predicted_delay_s": 2.47020885842759,
+    "measured_delay_s": 2.470288,
+    "delay_residual_ms": 0.0791415724101796,
+    "residual_doppler_hz": -0.5,
+    "peak_above_background_db": 51.930564880371094,
+    "manual_doppler_adjustment_hz": 0,
+    "status": "PASS"
+  },
+  {
+    "dataset": "18_59_33",
+    "period_s": 60.0,
+    "predicted_delay_s": 2.465432801046222,
+    "measured_delay_s": 2.46552,
+    "delay_residual_ms": 0.08719895377806708,
+    "residual_doppler_hz": -0.5,
+    "peak_above_background_db": 54.889183044433594,
+    "manual_doppler_adjustment_hz": 0,
+    "status": "PASS"
+  },
+  {
+    "dataset": "19_39_49",
+    "period_s": 30.0,
+    "predicted_delay_s": 2.4615642779815525,
+    "measured_delay_s": 2.461692,
+    "delay_residual_ms": 0.1277220184476846,
+    "residual_doppler_hz": -1.0,
+    "peak_above_background_db": 58.42472457885742,
+    "manual_doppler_adjustment_hz": 0,
+    "status": "PASS"
+  },
+  {
+    "dataset": "20_26_57",
+    "period_s": 60.0,
+    "predicted_delay_s": 2.457804557475837,
+    "measured_delay_s": 2.457928,
+    "delay_residual_ms": 0.12344252416296442,
+    "residual_doppler_hz": -1.0,
+    "peak_above_background_db": 52.48661422729492,
+    "manual_doppler_adjustment_hz": 0,
+    "status": "PASS"
+  },
+  {
+    "dataset": "21_37_58",
+    "period_s": 60.0,
+    "predicted_delay_s": 2.4539132382808164,
+    "measured_delay_s": 2.454,
+    "delay_residual_ms": 0.08676171918375886,
+    "residual_doppler_hz": 0.0,
+    "peak_above_background_db": 51.66267776489258,
+    "manual_doppler_adjustment_hz": 0,
+    "status": "PASS"
+  }
+]

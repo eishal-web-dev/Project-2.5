@@ -1,0 +1,27 @@
+{ 
+    "global": {
+        "core:version": "1.0.0",
+        "core:recorder": "vrt_to_sigmf",
+        "core:sample_rate": 250000,
+        "core:datatype": "ci16_le",
+        "core:author": "WSRT",
+        "core:description": "zadoff-chu-fs250000-fzc25000-l750000-q1351-30sec-8x.sigmf-meta;57;1792870790;moon",
+        "vrt:cal_time": 1792863614,
+        "vrt:rx_gain": 0,
+        "vrt:bandwidth": 1600000000,
+        "vrt:reference": "external",
+        "vrt:time_source": "pps",
+        "vrt:stream_id": 1,
+        "vrt:channel": 0
+    },
+    "annotations": [],
+    "captures": [
+        {
+            "core:sample_start": 0,
+            "core:frequency": 1299650000,
+            "vrt:frac_frequency": 0.000000e+00,
+            "core:datetime": "2026-10-24T19:39:49.000000000"
+        }
+    ]
+}
+

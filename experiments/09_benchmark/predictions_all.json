@@ -1,0 +1,97 @@
+[
+  {
+    "dataset": "18_15_53",
+    "utc": "2026-10-24T18:15:53.000",
+    "reference": {
+      "path": "04_multi_echo/data/tx.sigmf-data",
+      "period_samples": 15000000,
+      "root": 2707,
+      "chip_rate": 50000,
+      "period_s": 60.0
+    },
+    "frequency_hz": 1299650000.0,
+    "sample_rate": 250000,
+    "metadata_tx_offset_s": 1.0,
+    "predicted_delay_s": 2.47020885842759,
+    "predicted_doppler_hz": 2499.483769744765,
+    "doppler_drift_hz_s": -0.09235564889250218,
+    "lunar_depth_s": 0.011590685179945388,
+    "fit_max_error_hz": 0.04126114436348871
+  },
+  {
+    "dataset": "18_59_33",
+    "utc": "2026-10-24T18:59:33.000",
+    "reference": {
+      "path": "04_multi_echo/data/tx.sigmf-data",
+      "period_samples": 15000000,
+      "root": 2707,
+      "chip_rate": 50000,
+      "period_s": 60.0
+    },
+    "frequency_hz": 1299650000.0,
+    "sample_rate": 250000,
+    "metadata_tx_offset_s": 1.0,
+    "predicted_delay_s": 2.465432801046222,
+    "predicted_doppler_hz": 2228.2155215247844,
+    "doppler_drift_hz_s": -0.11632694798035488,
+    "lunar_depth_s": 0.011590685179945388,
+    "fit_max_error_hz": 0.03569286478477807
+  },
+  {
+    "dataset": "19_39_49",
+    "utc": "2026-10-24T19:39:49.000",
+    "reference": {
+      "path": "09_benchmark/data/reference/tx30.sigmf-data",
+      "period_samples": 7500000,
+      "root": 1351,
+      "chip_rate": 25000,
+      "period_s": 30.0
+    },
+    "frequency_hz": 1299650000.0,
+    "sample_rate": 250000,
+    "metadata_tx_offset_s": 1.0,
+    "predicted_delay_s": 2.4615642779815525,
+    "predicted_doppler_hz": 1926.1599761277387,
+    "doppler_drift_hz_s": -0.13496069464348426,
+    "lunar_depth_s": 0.011590685179945388,
+    "fit_max_error_hz": 0.029353889069398065
+  },
+  {
+    "dataset": "20_26_57",
+    "utc": "2026-10-24T20:26:57.000",
+    "reference": {
+      "path": "04_multi_echo/data/tx.sigmf-data",
+      "period_samples": 15000000,
+      "root": 2707,
+      "chip_rate": 50000,
+      "period_s": 60.0
+    },
+    "frequency_hz": 1299650000.0,
+    "sample_rate": 250000,
+    "metadata_tx_offset_s": 1.0,
+    "predicted_delay_s": 2.457804557475837,
+    "predicted_doppler_hz": 1521.424420800103,
+    "doppler_drift_hz_s": -0.1517341735090961,
+    "lunar_depth_s": 0.011590685179945388,
+    "fit_max_error_hz": 0.02059685422614166
+  },
+  {
+    "dataset": "21_37_58",
+    "utc": "2026-10-24T21:37:58.000",
+    "reference": {
+      "path": "04_multi_echo/data/tx.sigmf-data",
+      "period_samples": 15000000,
+      "root": 2707,
+      "chip_rate": 50000,
+      "period_s": 60.0
+    },
+    "frequency_hz": 1299650000.0,
+    "sample_rate": 250000,
+    "metadata_tx_offset_s": 1.0,
+    "predicted_delay_s": 2.4539132382808164,
+    "predicted_doppler_hz": 842.3654236313936,
+    "doppler_drift_hz_s": -0.16530902256905974,
+    "lunar_depth_s": 0.011590685179945388,
+    "fit_max_error_hz": 0.006300440909512872
+  }
+]
