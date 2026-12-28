@@ -1,0 +1,17 @@
+set,mode,decoder,exact_random,exact_greeting,blank_total,wrong_total
+trials,flat,original,20,5,0,0
+trials,flat,decoded,20,5,0,0
+trials,amplitude,original,20,5,0,0
+trials,amplitude,decoded,20,5,0,0
+trials,complex,original,0,0,25,0
+trials,complex,decoded,19,5,1,0
+trials,noise,original,0,0,25,0
+trials,noise,decoded,0,0,25,0
+fresh,flat,original,20,5,0,0
+fresh,flat,decoded,20,5,0,0
+fresh,amplitude,original,20,5,0,0
+fresh,amplitude,decoded,20,5,0,0
+fresh,complex,original,1,0,24,0
+fresh,complex,decoded,18,4,3,0
+fresh,noise,original,0,0,25,0
+fresh,noise,decoded,0,0,25,0
