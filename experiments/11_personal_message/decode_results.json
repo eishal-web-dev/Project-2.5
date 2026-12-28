@@ -1,0 +1,9 @@
+{
+  "experiment": "simulated lunar message recovery",
+  "injected_delay_seconds": 2.5,
+  "injected_doppler_hz": 8.0,
+  "estimated_audio_carrier_hz": 707.9909960607766,
+  "decoded_message": "HI, I'M EISHAL FROM PAKISTAN",
+  "exact_match": true,
+  "real_lunar_transmission": false
+}
