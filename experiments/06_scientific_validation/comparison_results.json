@@ -1,0 +1,13 @@
+{
+  "original": {
+    "ghost_relative_to_main_db": -3.652201406604571,
+    "main_peak_above_background_db": 56.90111792814406,
+    "frequency_bins": 49
+  },
+  "improved": {
+    "ghost_relative_to_main_db": 3.9255637167164132,
+    "main_peak_above_background_db": 51.18666308260324,
+    "frequency_bins": 49
+  },
+  "estimated_ghost_suppression_db": -7.577765123320985
+}

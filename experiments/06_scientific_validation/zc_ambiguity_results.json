@@ -1,0 +1,44 @@
+[
+  {
+    "chip_shift": 1108,
+    "delay_ms": 22.16,
+    "doppler_hz": 10.733333333333333,
+    "delay_difference_ms": 0.02399999999984359,
+    "doppler_difference_hz": 0.7666666666666675
+  },
+  {
+    "chip_shift": 1108,
+    "delay_ms": 22.16,
+    "doppler_hz": -10.733333333333333,
+    "delay_difference_ms": 0.02399999999984359,
+    "doppler_difference_hz": 22.233333333333334
+  },
+  {
+    "chip_shift": 0,
+    "delay_ms": 0.0,
+    "doppler_hz": 0.0,
+    "delay_difference_ms": 22.136000000000156,
+    "doppler_difference_hz": 11.5
+  },
+  {
+    "chip_shift": 0,
+    "delay_ms": 0.0,
+    "doppler_hz": 0.0,
+    "delay_difference_ms": 22.136000000000156,
+    "doppler_difference_hz": 11.5
+  },
+  {
+    "chip_shift": -1108,
+    "delay_ms": -22.16,
+    "doppler_hz": -10.733333333333333,
+    "delay_difference_ms": 44.296000000000156,
+    "doppler_difference_hz": 22.233333333333334
+  },
+  {
+    "chip_shift": -1108,
+    "delay_ms": -22.16,
+    "doppler_hz": 10.733333333333333,
+    "delay_difference_ms": 44.296000000000156,
+    "doppler_difference_hz": 0.7666666666666675
+  }
+]
