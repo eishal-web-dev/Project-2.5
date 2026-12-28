@@ -10,7 +10,7 @@ from benchmark import encode,fs
 from tracker import track
 from diversity import acquire,combine
 
-def trial(seed, repeat=False, personal=False):
+def trial(seed, repeat=False, personal=False, combined_only=False):
     rng=np.random.default_rng(seed)
     message=' '.join(''.join(rng.choice(list('ABCDEFGHIJKLMNOPQRSTUVWXYZ'),4)) for _ in range(4))
     if personal:
@@ -20,7 +20,7 @@ def trial(seed, repeat=False, personal=False):
     pad=(round(fs*rng.uniform(2.4,2.7)),fs)
     rows=[]
     for case in ['fade','combined','noise']:
-        if personal and case!='combined':
+        if combined_only and case!='combined':
             continue
         frames=[]
         for j in range(3):
