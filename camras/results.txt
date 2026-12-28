@@ -1,0 +1,3 @@
+CW end times (s) 11.0 13.48 difference 2.48
+10 offset Hz 2528 delay s 2.47152 score 0.809
+11 offset Hz 2522 delay s 2.47192 score 0.7719
