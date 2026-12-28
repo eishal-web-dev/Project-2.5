@@ -20,7 +20,7 @@ def trial(seed, repeat=False, personal=False):
     pad=(round(fs*rng.uniform(2.4,2.7)),fs)
     rows=[]
     for case in ['fade','combined','noise']:
-        if (repeat or personal) and case!='combined':
+        if personal and case!='combined':
             continue
         frames=[]
         for j in range(3):
