@@ -1,0 +1,26 @@
+{
+  "rx": {
+    "samples": 61750000,
+    "duration_seconds": 247.0,
+    "mean_power": 1262928084.8047824,
+    "minimum_power": 388435.40625,
+    "maximum_power": 1301594368.0,
+    "strongest_frequency_offset_hz": 610.3515625,
+    "peak_to_median_spectrum_db": 15.891804695129395,
+    "clipped_components": 43889085,
+    "lowest_power_second": 245,
+    "highest_power_second": 113
+  },
+  "wsrt0": {
+    "samples": 61750000,
+    "duration_seconds": 247.0,
+    "mean_power": 789.0015683193438,
+    "minimum_power": 103.15428924560547,
+    "maximum_power": 1137.7674560546875,
+    "strongest_frequency_offset_hz": 3387.451171875,
+    "peak_to_median_spectrum_db": 12.65899658203125,
+    "clipped_components": 0,
+    "lowest_power_second": 245,
+    "highest_power_second": 146
+  }
+}
