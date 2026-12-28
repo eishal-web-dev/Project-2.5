@@ -1,0 +1,24 @@
+{
+  "experiment": 10,
+  "objective": "Evaluate false detections in lunar radar reconstruction",
+  "datasets": [
+    "18_15_53",
+    "18_59_33",
+    "19_39_49",
+    "20_26_57",
+    "21_37_58"
+  ],
+  "controls": [
+    "correct_reference",
+    "noise_only",
+    "random_reference",
+    "wrong_zadoff_chu_reference",
+    "wrong_doppler_prediction"
+  ],
+  "random_seed": 2026,
+  "maximum_delay_residual_ms": 1.0,
+  "maximum_doppler_residual_hz": 2.0,
+  "provisional_minimum_peak_above_background_db": 30.0,
+  "manual_doppler_adjustment": false,
+  "retain_all_results": true
+}
