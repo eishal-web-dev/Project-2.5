@@ -1,0 +1,11 @@
+test_ambiguous (test_echo.EchoTests.test_ambiguous) ... ok
+test_no_echo (test_echo.EchoTests.test_no_echo) ... ok
+test_other_rates (test_echo.EchoTests.test_other_rates) ... ok
+test_outside_window (test_echo.EchoTests.test_outside_window) ... ok
+test_silent_and_short (test_echo.EchoTests.test_silent_and_short) ... ok
+test_variable_lag (test_echo.EchoTests.test_variable_lag) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.218s
+
+OK

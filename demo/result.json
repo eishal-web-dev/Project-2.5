@@ -1,0 +1,9 @@
+{
+  "candidate_seconds": 2.456,
+  "peak_score": 0.9738,
+  "margin": 0.52456,
+  "sample_step_ms": 2,
+  "reference_start": 0.4,
+  "reference_length": 1.8,
+  "input": "simulation.wav"
+}
