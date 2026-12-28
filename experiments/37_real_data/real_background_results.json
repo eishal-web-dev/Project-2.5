@@ -1,0 +1,38 @@
+[
+  {
+    "start_seconds": 4,
+    "duration": 58,
+    "traditional": "",
+    "neural": "",
+    "fusion": "",
+    "final": "",
+    "false_acceptance": 0
+  },
+  {
+    "start_seconds": 64,
+    "duration": 58,
+    "traditional": "",
+    "neural": "",
+    "fusion": "",
+    "final": "",
+    "false_acceptance": 0
+  },
+  {
+    "start_seconds": 124,
+    "duration": 58,
+    "traditional": "",
+    "neural": "",
+    "fusion": "",
+    "final": "",
+    "false_acceptance": 0
+  },
+  {
+    "start_seconds": 184,
+    "duration": 58,
+    "traditional": "",
+    "neural": "",
+    "fusion": "",
+    "final": "",
+    "false_acceptance": 0
+  }
+]
