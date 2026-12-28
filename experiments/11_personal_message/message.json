@@ -1,0 +1,8 @@
+{
+  "message": "HI, I'M EISHAL FROM PAKISTAN",
+  "morse": ".... .. --..-- / .. .----. -- / . .. ... .... .- .-.. / ..-. .-. --- -- / .--. .- -.- .. ... - .- -.",
+  "sample_rate_hz": 48000,
+  "audio_tone_hz": 700,
+  "duration_seconds": 32.04,
+  "transmitted": false
+}
