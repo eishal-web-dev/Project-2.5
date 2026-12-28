@@ -1,0 +1,9 @@
+{
+  "assumed_near_surface_delay_s": 2.455885,
+  "assumed_lunar_depth_s": 0.011590685,
+  "assumed_doppler_half_width_hz": 11.0,
+  "selected_peak_delay_s": 2.456032,
+  "selected_peak_doppler_hz": -0.5,
+  "selected_peak_above_median_db": 49.668006896972656,
+  "retained_grid_fraction": 0.226514083285549
+}

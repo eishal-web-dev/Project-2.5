@@ -1,0 +1,70 @@
+{
+  "recording_start_utc": "2026-10-24T21:04:55.000",
+  "model": "Approximate bistatic spherical Moon",
+  "stations": {
+    "dwingeloo": {
+      "lon": 6.396,
+      "lat": 52.812,
+      "elevation": 0.015,
+      "body": 399
+    },
+    "westerbork": {
+      "lon": 6.604,
+      "lat": 52.915,
+      "elevation": 0.015,
+      "body": 399
+    }
+  },
+  "predicted_initial_delay_s": 2.4554464208084403,
+  "predicted_initial_doppler_hz": 1165.7279619415172,
+  "predicted_doppler_drift_hz_s": -0.16082670201240987,
+  "predicted_lunar_delay_depth_s": 0.011590685179945388,
+  "fit_max_error_hz": 0.012899526570890885,
+  "predictions": [
+    {
+      "seconds": 0,
+      "delay_s": 2.4554464208084403,
+      "doppler_hz": 1165.7152358215762
+    },
+    {
+      "seconds": 30,
+      "delay_s": 2.455419567180371,
+      "doppler_hz": 1160.8997336917662
+    },
+    {
+      "seconds": 60,
+      "delay_s": 2.455392824740548,
+      "doppler_hz": 1156.0820639790745
+    },
+    {
+      "seconds": 90,
+      "delay_s": 2.4553661935438615,
+      "doppler_hz": 1151.2613596503486
+    },
+    {
+      "seconds": 120,
+      "delay_s": 2.4553396736551814,
+      "doppler_hz": 1146.4380542221645
+    },
+    {
+      "seconds": 150,
+      "delay_s": 2.4553132651443694,
+      "doppler_hz": 1141.6117141779464
+    },
+    {
+      "seconds": 180,
+      "delay_s": 2.455286968076296,
+      "doppler_hz": 1136.7827730342703
+    },
+    {
+      "seconds": 210,
+      "delay_s": 2.4552607825108415,
+      "doppler_hz": 1131.9512307911361
+    },
+    {
+      "seconds": 240,
+      "delay_s": 2.4552347085128767,
+      "doppler_hz": 1127.116653931968
+    }
+  ]
+}

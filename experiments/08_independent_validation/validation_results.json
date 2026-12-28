@@ -1,0 +1,11 @@
+{
+  "predicted_delay_s": 2.4554464208084403,
+  "measured_peak_delay_s": 2.45552,
+  "peak_delay_residual_ms": 0.0735791915595918,
+  "residual_doppler_hz": -0.5,
+  "peak_above_background_db": 51.78411102294922,
+  "manual_doppler_adjustment_hz": 0,
+  "doppler_grid_spacing_hz": 0.5,
+  "assumed_transmission_offset_s": 1.0,
+  "validation_type": "Separate recording, same observing campaign"
+}

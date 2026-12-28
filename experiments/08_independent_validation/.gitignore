@@ -1,0 +1,7 @@
+*.sigmf-data
+*.npz
+__pycache__/
+
+*.npz
+*.sigmf-data
+__pycache__/
