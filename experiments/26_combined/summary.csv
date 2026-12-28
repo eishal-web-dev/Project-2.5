@@ -1,0 +1,15 @@
+loss_pct,seconds,receiver,random_exact_20,greeting_exact_5,blank_25,wrong_25,timing_within_5ms_25,blank_despite_close_timing
+0,0.0,original,0,0,25,0,18,18
+0,0.0,adaptive,20,5,0,0,25,0
+25,11.58,original,0,0,25,0,16,16
+25,11.58,adaptive,14,1,10,0,25,10
+50,23.16,original,0,0,25,0,17,17
+50,23.16,adaptive,9,1,15,0,25,15
+60,27.792,original,0,0,25,0,20,20
+60,27.792,adaptive,2,1,22,0,25,22
+75,34.74,original,0,0,25,0,12,12
+75,34.74,adaptive,0,0,25,0,25,25
+80,37.056,original,0,0,25,0,5,5
+80,37.056,adaptive,0,0,25,0,25,25
+100,46.32,original,0,0,25,0,,
+100,46.32,adaptive,0,0,25,0,,
