@@ -4,7 +4,7 @@ from run import trial,root,ThreadPoolExecutor,csv
 def pair(seed):
     rows=[]
     for fixed in [False,True]:
-        r=trial(seed,repeat=fixed,personal=seed==45020)[0]
+        r=trial(seed,repeat=fixed,personal=seed==45020)[-1 if seed==45020 else 1]
         r['same_channel']=fixed
         rows.append(r)
     assert rows[0]['adaptive']==rows[1]['adaptive']
